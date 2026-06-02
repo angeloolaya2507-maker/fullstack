@@ -1,0 +1,8 @@
+{
+  "name": "Planificador Académico Full Stack",
+  "description": "Aplicación web académica que conecta un frontend en React con un backend en Express para administrar cursos, explorar sílabos, y generar planes de estudio personalizados con inteligencia artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
